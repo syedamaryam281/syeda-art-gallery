@@ -278,3 +278,48 @@ footer {
         height: 260px;
     }
 }
+/* Social Media Footer Boxes */
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+    padding: 30px 15px;
+    margin: 20px auto;
+}
+
+.social-links a {
+    display: inline-block;
+    text-decoration: none;
+    color: #9b5474;
+    background: #fff0f6;
+    border: 1px solid #f2c5d8;
+    border-radius: 15px;
+    padding: 16px 35px;
+    min-width: 130px;
+    text-align: center;
+    font-size: 17px;
+    font-weight: bold;
+    transition: 0.3s ease;
+    box-shadow: 0 4px 12px rgba(180, 100, 140, 0.12);
+}
+
+.social-links a:hover {
+    background: #e9a9c5;
+    color: white;
+    transform: translateY(-5px);
+    box-shadow: 0 7px 16px rgba(180, 100, 140, 0.2);
+}
+
+@media (max-width: 600px) {
+    .social-links {
+        gap: 12px;
+    }
+
+    .social-links a {
+        min-width: 100px;
+        padding: 13px 20px;
+        font-size: 15px;
+    }
+}
